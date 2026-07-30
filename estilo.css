@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  text-align: center;
+  margin: 0;
+}
+
+header {
+  background-color: steelblue;
+  color: white;
+  padding: 20px;
+}
+
+nav {
+  background-color: lightgray;
+  padding: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  margin: 15px;
+}
+
+main {
+  padding: 20px;
+}
+
+img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+button {
+  background-color: steelblue;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+}
+
+button:hover {
+  background-color: darkblue;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  padding: 15px;
+  margin-top: 20px;
+}
